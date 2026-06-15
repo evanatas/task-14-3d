@@ -1,0 +1,12 @@
+# рабочая папка COLMAP (база, sparse-модель, промежуточные скрипты)
+work/
+*.db
+
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store

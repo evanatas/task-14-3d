@@ -1,0 +1,11 @@
+pycolmap>=4.0
+open3d>=0.19
+numpy>=2.0
+plotly>=6.0
+kaleido
+pillow
+matplotlib
+# для запуска ноутбука
+nbformat
+nbconvert
+ipykernel
